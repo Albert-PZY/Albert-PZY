@@ -1,3 +1,5 @@
+![Leo contribution garden](./leo.gif)
+
 ![Albert-PZY](./github-metrics.svg)
 
 <!--
